@@ -5,7 +5,11 @@ use std::process;
 
 const FAILED_LOGIN_THRESHOLD: usize = 3;
 const SUSPICIOUS_KEYWORDS: [&str; 5] = [
-    "../", "union select", "drop table", "/etc/passwd", "<script>",
+    "../",
+    "union select",
+    "drop table",
+    "/etc/passwd",
+    "<script>",
 ];
 const RED: &str = "\x1b[31m";
 const GREEN: &str = "\x1b[32m";
